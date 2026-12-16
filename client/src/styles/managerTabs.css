@@ -1,0 +1,46 @@
+
+.manager-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 15px;
+    padding: 8px;
+    background: #ffffff;
+    border: 1.5px solid #d1c4e9;
+    border-radius: 8px;
+}
+
+.manager-tab {
+    padding: 12px 24px;
+    border: 1px solid #d1c4e9;
+    border-radius: 6px;
+    background: #f4f0f7;
+    color: #4a148c;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.manager-tab:hover {
+    background: #e1d5f0;
+}
+
+.manager-tab.active {
+    background: #6a1b9a;
+    border-color: #6a1b9a;
+    color: #ffffff;
+}
+
+.manager-tab:focus-visible {
+    outline: 3px solid #6a1b9a;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .manager-tab {
+        flex: 1 1 120px;
+        padding: 12px;
+    }
+}

@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShareTrends | Customer Kiosk</title>
+
+    <!-- Load React CSS automatically -->
+    <% reactStyles.forEach((stylesheet) => { %>
+        <link rel="stylesheet" href="<%= stylesheet %>">
+    <% }); %>
+</head>
+<body>
+    <!-- React renders the Customer Kiosk here -->
+    <div id="root"></div>
+
+    <!-- Load React JavaScript automatically -->
+    <script type="module" src="<%= reactScript %>"></script>
+</body>
+</html>

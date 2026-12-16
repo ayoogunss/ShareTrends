@@ -1,0 +1,32 @@
+:root { font-family: system-ui, sans-serif; color: #162a44; background: #eaf0f8; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 32px; background: #fff; border-bottom: 1px solid #c6d2e2; }
+h1 { margin: 0; font-size: 1.8rem; }
+a { color: #074f9f; }
+main { padding: 0 32px 32px; }
+.cashier-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
+.category { margin-bottom: 24px; overflow: hidden; border-radius: 10px; background: #fff; }
+.category h2 { margin: 0; padding: 12px 18px; background: #0b5abd; color: white; font-size: 1.15rem; }
+.menu-row { display: flex; overflow-x: auto; }
+.menu-card { flex: 0 0 180px; padding: 18px; border-right: 1px solid #dae2ed; display: flex; flex-direction: column; }
+.menu-card h3 { font-size: 1rem; margin: 0; flex: 1; }
+button, select, input { font: inherit; min-height: 44px; border-radius: 6px; }
+button { border: 0; padding: 10px 18px; background: #0b5abd; color: white; cursor: pointer; }
+button:hover { background: #074589; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #ad6100; outline-offset: 3px; }
+.order-panel { background: #fff; border: 1px solid #c6d2e2; border-radius: 10px; padding: 22px; }
+.order-panel h2 { margin-top: 0; }
+label { display: block; margin: 12px 0 6px; font-weight: 600; }
+select, input { width: 100%; padding: 8px; border: 1px solid #72849b; background: white; }
+#order-items { list-style: none; padding: 0; max-height: 340px; overflow-y: auto; }
+#order-items li { display: flex; gap: 10px; align-items: center; padding: 10px 0; border-bottom: 1px solid #dae2ed; }
+#order-items li span:first-child { flex: 1; }
+dl div { display: flex; justify-content: space-between; margin: 12px 0; }
+dd { margin: 0; }
+.total { font-size: 1.3rem; font-weight: 700; }
+#charge { width: 100%; }
+#status { margin: 18px 32px; min-height: 24px; font-weight: 600; }
+.note { color: #526279; font-size: .85rem; }
+@media (max-width: 800px) { .cashier-layout { grid-template-columns: 1fr; } header { padding: 16px; } main { padding: 0 16px 24px; } #status { margin: 16px; } }
