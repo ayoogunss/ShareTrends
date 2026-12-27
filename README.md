@@ -1,12 +1,29 @@
 # ShareTrends
 
-A Point of Sale (POS) and inventory management system built with a React
-frontend, an Express.js backend, EJS templates, and a PostgreSQL
-database.
+ShareTrends is a point-of-sale and inventory system for a bubble tea shop. Customers customize drinks at a self-service kiosk, cashiers take orders, and managers review inventory and sales. The application uses React, Express, EJS and PostgreSQL.
 
 ## Project credits
 
-ShareTrends is a public snapshot of CSCE 331 Project 3, developed by Squad 24. The original team contributed the application code, tests, and documentation. This repository starts with a single snapshot and omits individual commit history.
+Squad 24 built ShareTrends for Texas A&M’s CSCE 331 Project 3. This public repository began as a snapshot of the team’s work. The original Git history remains in the private course repository.
+
+## Contributions by [@ayoogunss](https://github.com/ayoogunss)
+
+I opened **10 pull requests** that merged into the original main branch. My work spanned all three interfaces.
+
+| Area | What I contributed | Explore the code |
+| --- | --- | --- |
+| Customer kiosk | Built the React kiosk, connected the menu to PostgreSQL, and added drink search, customization and keyboard navigation. | [Kiosk UI](client/src/pages/KioskPage.jsx) · [Order service](services/createKioskOrder.js) |
+| Cashier checkout | Added custom drinks to checkout and a control to increase cart quantities. | [Cashier UI](client/src/pages/CashierPage.jsx) · [Checkout](services/createOrder.js) |
+| Manager dashboard | Organized features into tabs and fixed order trend reporting. | [Dashboard](client/src/pages/ManagerPage.jsx) · [Order trends query](database/getOrderTrends.js) |
+
+[Browse the original commit and pull request reports](docs/HISTORY.md)
+
+<details>
+<summary>Preview my 17 non-merge commits</summary>
+
+![Commit history report for ayoogunss](docs/commits.png)
+
+</details>
 
 ## Technology Stack
 
