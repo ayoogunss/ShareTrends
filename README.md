@@ -1,14 +1,55 @@
 # ShareTrends
 
-ShareTrends is a point-of-sale and inventory system for a bubble tea shop. Customers customize drinks at a self-service kiosk, cashiers take orders, and managers review inventory and sales. The application uses React, Express, EJS and PostgreSQL.
+ShareTrends is a point-of-sale and inventory system for a bubble tea shop. Customers customize drinks at a self-service kiosk, cashiers take orders, and managers track inventory and sales.
 
-## Project credits
+[Try the customer kiosk](https://squad-24-project-3.onrender.com/kiosk) · [Team development](#team-development) · [My contributions](#my-contributions) · [Local setup](#setup-after-cloning-the-repository)
 
-Squad 24 built ShareTrends for Texas A&M’s CSCE 331 Project 3. This public repository began as a snapshot of the team’s work. The original Git history remains in the private course repository.
+## Customer kiosk
 
-## Contributions by [@ayoogunss](https://github.com/ayoogunss)
+Choose **Continue as Guest**, enter a name and select **Milk Series**. Pick a drink, add a topping and check how the price changes in the cart. You can explore the flow without placing an order.
 
-I opened **10 pull requests** that merged into the original main branch. My work spanned all three interfaces.
+![The live ShareTrends kiosk showing milk teas, a customized drink in the cart and the total with tax](docs/kiosk.png)
+
+<details>
+<summary>See the five drink customization options</summary>
+
+Customers can adjust ice, sugar, temperature, cup size and toppings. The kiosk shows the extra charge for each topping before the customer adds the drink to the cart.
+
+<img src="docs/customization.png" alt="Milk tea customization with ice, sugar, temperature, size and topping controls" width="500">
+
+</details>
+
+## Team development
+
+Our four-person team, **Squad 24**, built ShareTrends over three sprints in Texas A&M’s CSCE 331 course. We used GitHub Projects to assign issues, estimate work and track dependencies. We integrated changes through feature branches and pull requests.
+
+The public repository started as a snapshot. The original private repository recorded **131 commits**. The screenshots below show the course repository and project board. They are cropped to focus on the work, with teammates’ names, avatars and private links omitted.
+
+<details>
+<summary>Original repository and releases</summary>
+
+The original main branch shows 131 commits. GitHub also lists 24 branches, three tags, three releases and four contributors at the time of capture.
+
+![Private course repository overview showing the main branch, 24 branches, three tags and 131 commits](docs/team/repository.png)
+
+![GitHub sidebar showing three releases, Sprint 3 as the latest release and four contributors](docs/team/releases.png)
+
+</details>
+
+<details>
+<summary>Sprint planning and backlog</summary>
+
+These two views show the same six Sprint 1 tasks. The team tracked the project setup, PostgreSQL connection, API endpoints and deployment alongside their estimates and dependencies.
+
+![GitHub Projects backlog with six completed tasks and their priorities](docs/team/sprint-planning.png)
+
+![The same six rows in order, showing priorities, estimates, dependencies and the Sprint 1 assignment](docs/team/planning-columns.png)
+
+</details>
+
+## My contributions
+
+I’m [@ayoogunss](https://github.com/ayoogunss). I opened **10 pull requests** that merged into the original main branch. My work spanned all three interfaces.
 
 | Area | What I contributed | Explore the code |
 | --- | --- | --- |
@@ -16,12 +57,27 @@ I opened **10 pull requests** that merged into the original main branch. My work
 | Cashier checkout | Added custom drinks to checkout and a control to increase cart quantities. | [Cashier UI](client/src/pages/CashierPage.jsx) · [Checkout](services/createOrder.js) |
 | Manager dashboard | Organized features into tabs and fixed order trend reporting. | [Dashboard](client/src/pages/ManagerPage.jsx) · [Order trends query](database/getOrderTrends.js) |
 
-[Browse the original commit and pull request reports](docs/HISTORY.md)
+<details>
+<summary>My assignments and the checkout handoff</summary>
+
+I connected the kiosk to the order API (issue 36). The board lists the next steps separately. A teammate handled updates to sales reports and inventory (37) and the order confirmation screen (38).
+
+![Kiosk tasks assigned to ayoogunss, followed by the reporting and confirmation tasks assigned to a teammate](docs/team/kiosk-handoff.png)
+
+When the team moved to React, we split the work by interface. I integrated React into the customer kiosk (53) and added customer check-in (55). Other team members handled the shared setup, cashier screen, manager dashboard and portal.
+
+![React tasks for four interfaces, with customer kiosk integration and check-in assigned to ayoogunss](docs/team/react-tasks.png)
+
+</details>
 
 <details>
-<summary>Preview my 17 non-merge commits</summary>
+<summary>Commit and pull request history</summary>
 
-![Commit history report for ayoogunss](docs/commits.png)
+GitHub attributes 30 commits on the original main branch to my account, including 17 non-merge commits and 13 merges. These two reports were generated from Git and GitHub records. The [text version and counting details](docs/HISTORY.md) explain how the private history relates to this public snapshot.
+
+![17 non-merge commits by ayoogunss](docs/commits.png)
+
+![10 pull requests opened by ayoogunss and merged into the original main branch](docs/pull-requests.png)
 
 </details>
 
